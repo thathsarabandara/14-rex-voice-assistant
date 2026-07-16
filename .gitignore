@@ -1,23 +1,62 @@
-# Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
-*$py.class
-
-# C extensions
 *.so
 
-# Environments
-.env
-.venv
-env/
+# Virtual environments
+.venv/
 venv/
-ENV/
-env.bak/
-venv.bak/
+env/
 
-# Pytest
+# Environment files — keep only the example
+.env
+.env.*
+!.env.example
+
+# Pytest / coverage
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+test-results/
 
-# IDEs
-.idea/
+# Build / dist
+dist/
+build/
+*.egg-info/
+
+# AI model weights — mount externally
+models/*.pt
+models/*.onnx
+models/*.bin
+models/*.engine
+models/*.tflite
+models/piper/
+models/silero/
+
+# Audio files — never commit recordings
+audio/
+speaker-samples/
+generated-audio/
+training-runs/
+*.wav
+*.mp3
+*.ogg
+*.webm
+*.flac
+*.pcm
+# Allow test fixtures
+!tests/fixtures/**
+
+# Logs
+*.log
+logs/
+
+# IDE
 .vscode/
+.idea/
+.DS_Store
+
+# Docker
+.dockerignore
