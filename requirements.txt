@@ -1,7 +1,48 @@
-fastapi
-uvicorn
-pydantic
-pydantic-settings
-pytest
-sqlalchemy
-pymysql
+# ── Runtime ──────────────────────────────────────────────────────────────────
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+pydantic==2.10.3
+pydantic-settings==2.6.1
+
+# ── Database ─────────────────────────────────────────────────────────────────
+sqlalchemy==2.0.36
+alembic==1.14.0
+pymysql==1.1.1
+cryptography==43.0.3
+
+# ── Cache / Sessions ─────────────────────────────────────────────────────────
+redis==5.2.1
+
+# ── Messaging ────────────────────────────────────────────────────────────────
+aiokafka==0.11.0
+
+# ── HTTP Client ──────────────────────────────────────────────────────────────
+httpx==0.28.1
+PyJWT==2.10.1
+
+# ── Vector Database ──────────────────────────────────────────────────────────
+qdrant-client==1.12.1
+
+# ── Object Storage ───────────────────────────────────────────────────────────
+minio==7.2.11
+
+# ── Audio Processing ─────────────────────────────────────────────────────────
+numpy==1.26.4
+scipy==1.14.1
+soundfile==0.12.1
+librosa==0.10.2.post1
+python-multipart==0.0.18
+
+# ── Speech-to-Text ───────────────────────────────────────────────────────────
+faster-whisper==1.0.3
+torch==2.5.1
+torchaudio==2.5.1
+
+# ── Speaker Verification ─────────────────────────────────────────────────────
+speechbrain==1.0.1
+
+# ── Voice Activity Detection ─────────────────────────────────────────────────
+silero-vad==5.1.2
+
+# ── Monitoring ───────────────────────────────────────────────────────────────
+prometheus-client==0.21.1
